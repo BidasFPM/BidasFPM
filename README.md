@@ -84,7 +84,7 @@ These are the technologies I use or study.
 </picture>
 
 <!-- SNAPSHOT:START -->
-<sub>Last successful sync: 2026-12-03 UTC · Contribution period: 2025-11-30 → 2026-12-03 · Projects ordered by latest push.</sub>
+<sub>Last successful sync: 2026-12-04 UTC · Contribution period: 2025-11-30 → 2026-12-04 · Projects ordered by latest push.</sub>
 <!-- SNAPSHOT:END -->
 
 <picture>
