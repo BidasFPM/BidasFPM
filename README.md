@@ -84,7 +84,7 @@ These are the technologies I use or study.
 </picture>
 
 <!-- SNAPSHOT:START -->
-<sub>Last successful sync: 2026-12-13 UTC · Contribution period: 2025-12-14 → 2026-12-13 · Projects ordered by latest push.</sub>
+<sub>Last successful sync: 2026-12-15 UTC · Contribution period: 2025-12-14 → 2026-12-15 · Projects ordered by latest push.</sub>
 <!-- SNAPSHOT:END -->
 
 <picture>
@@ -165,7 +165,6 @@ Featured projects are ranked by stars, then forks — popularity belongs to the 
 - `2026-11-17` · Pushed code to [BidasFPM/Black-Glove-Cursor-Pack](https://github.com/BidasFPM/Black-Glove-Cursor-Pack)
 - `2026-11-17` · Created branch `main` in [BidasFPM/Black-Glove-Cursor-Pack](https://github.com/BidasFPM/Black-Glove-Cursor-Pack)
 - `2026-11-13` · Pushed code to [BidasFPM/R.E.P.O-Cosmetic-Unlocker](https://github.com/BidasFPM/R.E.P.O-Cosmetic-Unlocker)
-- `2026-11-13` · Published release [v1.1](https://github.com/BidasFPM/R.E.P.O-Cosmetic-Unlocker/releases/tag/v1.1)
 <!-- ACTIVITY:END -->
 
 ## 👾 Commit arcade
