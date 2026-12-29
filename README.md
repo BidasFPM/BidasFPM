@@ -48,6 +48,7 @@ and I like software that is clear, fast and genuinely useful.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="44" width="44" alt="Python" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="44" width="44" alt="C plus plus" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="44" width="44" alt="C" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/DEA584" height="44" width="44" alt="Rust" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="44" width="44" alt="SQL" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="44" width="44" alt="Batch / Terminal" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="44" width="44" alt="Visual Studio" />&nbsp;&nbsp;
@@ -55,7 +56,7 @@ and I like software that is clear, fast and genuinely useful.
   <img src="https://cdn.simpleicons.org/zedindustries/084CCF" height="44" width="44" alt="Zed" />
 </p>
 
-<p align="center"><samp>JavaScript · HTML · CSS · C# · Java · Python · C++ · C · SQL · Batch / Terminal · Visual Studio · VS Code · Zed</samp></p>
+<p align="center"><samp>JavaScript · HTML · CSS · C# · Java · Python · C++ · C · Rust · SQL · Batch / Terminal · Visual Studio · VS Code · Zed</samp></p>
 
 <details>
 <summary>⚙️ What I like building with them</summary>
@@ -67,7 +68,7 @@ and I like software that is clear, fast and genuinely useful.
 | Web interfaces | HTML · CSS · JavaScript |
 | Desktop apps | C# / WPF / .NET · Java · Python (PySide6, PyQt6, CustomTkinter) |
 | Data & storage | SQL |
-| Low-level Windows | C++ (Win32 / GDI) · C |
+| Low-level Windows | C++ (Win32 / GDI) · C · Rust |
 | Scripting & terminal | Batch (.bat) · Terminal |
 | Editors & IDEs | Visual Studio · Visual Studio Code · Zed |
 
